@@ -8,7 +8,6 @@ Extract. Categorize. Audit.
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![OCR](https://img.shields.io/badge/OCR-Enabled-0A7B83?style=for-the-badge)
 ![Output](https://img.shields.io/badge/Output-JSON-2E8B57?style=for-the-badge)
-![Agensi](https://img.shields.io/badge/Marketplace-Agensi.io-6C4DFF?style=for-the-badge)
 ![Runs](https://img.shields.io/badge/Runs-Locally-444444?style=for-the-badge)
 
 </div>
