@@ -1,0 +1,171 @@
+{
+  "summary": {
+    "invoices_checked": 5,
+    "invoices_flagged": 2,
+    "total_flags": 2,
+    "by_severity": {
+      "high": 2,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  "flags": [
+    {
+      "source_file": "skyline_flight.txt",
+      "invoice_number": "TR-5521",
+      "code": "TOTAL_MISMATCH",
+      "severity": "high",
+      "message": "Total 300.0 does not match subtotal/items (220.0) + tax (22.0) = 242.0."
+    },
+    {
+      "source_file": "acme_hosting_nov_copy.txt",
+      "invoice_number": "INV-1001",
+      "code": "DUPLICATE_INVOICE",
+      "severity": "high",
+      "message": "Same vendor and invoice number as acme_hosting_nov.txt."
+    }
+  ],
+  "invoices": [
+    {
+      "source_file": "acme_hosting_nov.txt",
+      "extraction_method": "text",
+      "vendor": "Acme Cloud Services Ltd",
+      "invoice_number": "INV-1001",
+      "date": "2026-11-05",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Web hosting plan",
+          "quantity": 2.0,
+          "unit_price": 50.0,
+          "amount": 100.0,
+          "category": "Software & Subscriptions"
+        },
+        {
+          "description": "Domain registration",
+          "quantity": 1.0,
+          "unit_price": 15.0,
+          "amount": 15.0,
+          "category": "Software & Subscriptions"
+        }
+      ],
+      "subtotal": 115.0,
+      "tax": 11.5,
+      "total": 126.5,
+      "needs_review": [],
+      "confidence": 1.0,
+      "category": "Software & Subscriptions",
+      "category_matched_on": "cloud"
+    },
+    {
+      "source_file": "acme_hosting_nov_copy.txt",
+      "extraction_method": "text",
+      "vendor": "Acme Cloud Services Ltd",
+      "invoice_number": "INV-1001",
+      "date": "2026-11-05",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Web hosting plan",
+          "quantity": 2.0,
+          "unit_price": 50.0,
+          "amount": 100.0,
+          "category": "Software & Subscriptions"
+        },
+        {
+          "description": "Domain registration",
+          "quantity": 1.0,
+          "unit_price": 15.0,
+          "amount": 15.0,
+          "category": "Software & Subscriptions"
+        }
+      ],
+      "subtotal": 115.0,
+      "tax": 11.5,
+      "total": 126.5,
+      "needs_review": [],
+      "confidence": 1.0,
+      "category": "Software & Subscriptions",
+      "category_matched_on": "cloud"
+    },
+    {
+      "source_file": "brightline_supplies.txt",
+      "extraction_method": "text",
+      "vendor": "Brightline Office Supplies",
+      "invoice_number": "BL-2040",
+      "date": "2026-10-21",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Printer paper",
+          "quantity": 10.0,
+          "unit_price": 4.0,
+          "amount": 40.0,
+          "category": "Office Supplies"
+        },
+        {
+          "description": "Toner cartridge",
+          "quantity": 2.0,
+          "unit_price": 30.0,
+          "amount": 60.0,
+          "category": "Office Supplies"
+        }
+      ],
+      "subtotal": 100.0,
+      "tax": 10.0,
+      "total": 110.0,
+      "needs_review": [],
+      "confidence": 1.0,
+      "category": "Office Supplies",
+      "category_matched_on": "paper"
+    },
+    {
+      "source_file": "cafe_bloom_lunch.txt",
+      "extraction_method": "text",
+      "vendor": "Cafe Bloom",
+      "invoice_number": "R-88",
+      "date": "2026-11-03",
+      "currency": null,
+      "line_items": [
+        {
+          "description": "Team lunch",
+          "quantity": 1.0,
+          "unit_price": 45.0,
+          "amount": 45.0,
+          "category": "Meals & Entertainment"
+        }
+      ],
+      "subtotal": null,
+      "tax": null,
+      "total": 45.0,
+      "needs_review": [],
+      "confidence": 1.0,
+      "category": "Meals & Entertainment",
+      "category_matched_on": "cafe"
+    },
+    {
+      "source_file": "skyline_flight.txt",
+      "extraction_method": "text",
+      "vendor": "Skyline Travel Co",
+      "invoice_number": "TR-5521",
+      "date": "2026-11-12",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Flight Delhi to Kolkata",
+          "quantity": 1.0,
+          "unit_price": 220.0,
+          "amount": 220.0,
+          "category": "Travel"
+        }
+      ],
+      "subtotal": 220.0,
+      "tax": 22.0,
+      "total": 300.0,
+      "needs_review": [],
+      "confidence": 1.0,
+      "category": "Travel",
+      "category_matched_on": "flight"
+    }
+  ]
+}
